@@ -1,0 +1,21 @@
+{
+  "name": "replyinger",
+  "displayName": "Replyinger",
+  "version": "1.0.0",
+  "description": "Set up Instagram and Facebook comment and DM automations, check your leads and results, and find out why an automation isn't answering, with your own Replyinger account.",
+  "author": {
+    "name": "Anantron International",
+    "url": "https://replyinger.com"
+  },
+  "homepage": "https://replyinger.com/docs/ai-connector",
+  "privacyPolicyUrl": "https://replyinger.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "facebook",
+    "dm",
+    "comments",
+    "automation",
+    "leads"
+  ]
+}

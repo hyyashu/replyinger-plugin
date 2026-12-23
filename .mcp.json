@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "replyinger": {
+      "type": "http",
+      "url": "https://replyinger.com/api/mcp"
+    }
+  }
+}
